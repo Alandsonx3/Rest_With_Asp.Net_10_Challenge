@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("APILibrary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+683c70702fe708e91cdcdf14cc04f9fc23958c95")]
 [assembly: System.Reflection.AssemblyProductAttribute("APILibrary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("APILibrary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

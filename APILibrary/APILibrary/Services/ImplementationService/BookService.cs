@@ -1,5 +1,7 @@
-﻿using APILibrary.Domain.Entities;
+﻿using APILibrary.Data.DTO;
+using APILibrary.Domain.Entities;
 using APILibrary.Domain.Repositories;
+using Mapster;
 
 namespace APILibrary.Services.ImplementationService
 {
@@ -11,11 +13,22 @@ namespace APILibrary.Services.ImplementationService
         {
             _repositoryBook = repositoryBook;
         } 
-
-        public Book Create(Book book)
+        public List<BookDTO> FindAll()
         {
-            _repositoryBook.Create(book);
-            return book;
+            return _repositoryBook.FindAll().Adapt<List<BookDTO>>();
+        }
+
+        public BookDTO FindById(long id)
+        {
+            return _repositoryBook.FindById(id).Adapt<BookDTO>();
+        }
+
+        public BookDTO Create(BookDTO book)
+        {
+            var entity = book.Adapt<Book>();
+            _repositoryBook.Create(entity);
+            
+            return entity.Adapt<BookDTO>();
         }
 
         public bool Delete(long id)
@@ -23,20 +36,13 @@ namespace APILibrary.Services.ImplementationService
             return _repositoryBook.Delete(id);
         }
 
-        public List<Book> FindAll()
-        {
-            return _repositoryBook.FindAll();
-        }
 
-        public Book FindById(long id)
+        public BookDTO Update(BookDTO book)
         {
-            return _repositoryBook.FindById(id);
-        }
+            var entity = book.Adapt<Book>();
+            _repositoryBook.Update(entity);
 
-        public Book Update(Book book)
-        {
-            _repositoryBook.Update(book);
-            return book;
+            return entity.Adapt<BookDTO>();
         }
     }
 }

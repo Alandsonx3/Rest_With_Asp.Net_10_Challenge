@@ -1,13 +1,14 @@
-﻿using APILibrary.Domain.Entities;
+﻿using APILibrary.Data.DTO;
+using APILibrary.Domain.Entities;
 
 namespace APILibrary.Services
 {
     public interface IBookService
     {
-        public Book Create(Book book);
-        public Book FindById(long id);
-        public Book Update(Book book);
+        public BookDTO Create(BookDTO book);
+        public BookDTO FindById(long id);
+        public BookDTO Update(BookDTO book);
         public bool Delete(long id);
-        public List<Book> FindAll();
+        public List<BookDTO> FindAll();
     }
 }

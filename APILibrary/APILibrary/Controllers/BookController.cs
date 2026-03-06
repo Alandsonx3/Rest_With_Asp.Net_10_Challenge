@@ -1,4 +1,5 @@
-﻿using APILibrary.Domain.Entities;
+﻿using APILibrary.Data.DTO;
+using APILibrary.Domain.Entities;
 using APILibrary.Services;
 using Microsoft.AspNetCore.Mvc;
 
@@ -18,7 +19,7 @@ namespace APILibrary.Controllers
         }
 
         [HttpPost]
-        public IActionResult Create([FromBody] Book book)
+        public IActionResult Create([FromBody] BookDTO book)
         {
             _logger.LogInformation($"Criando um novo livro {book.Id} {book.Title}");
 
@@ -63,7 +64,7 @@ namespace APILibrary.Controllers
 
 
         [HttpPut]
-        public IActionResult Update([FromBody] Book book)
+        public IActionResult Update([FromBody] BookDTO book)
         {
             _logger.LogInformation($"Atualizando o livro {book.Id} {book.Title}");
 

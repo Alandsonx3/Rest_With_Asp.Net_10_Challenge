@@ -81,3 +81,6 @@ C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Serilo
 C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Serilog.Sinks.Console.dll
 C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
 C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Serilog.Sinks.File.dll
+C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\obj\Debug\net10.0\APILibrary.sourcelink.json
+C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Mapster.dll
+C:\dev\challenge_aspnet10_library\APILibrary\APILibrary\bin\Debug\net10.0\Mapster.Core.dll

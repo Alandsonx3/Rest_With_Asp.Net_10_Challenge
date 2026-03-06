@@ -9,7 +9,7 @@
     "Parameters": [
       {
         "Name": "book",
-        "Type": "APILibrary.Domain.Entities.Book",
+        "Type": "APILibrary.Data.DTO.BookDTO",
         "IsRequired": true
       }
     ],
@@ -35,7 +35,7 @@
     "Parameters": [
       {
         "Name": "book",
-        "Type": "APILibrary.Domain.Entities.Book",
+        "Type": "APILibrary.Data.DTO.BookDTO",
         "IsRequired": true
       }
     ],

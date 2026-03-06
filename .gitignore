@@ -7,6 +7,7 @@
 *.user
 *.userosscache
 *.sln.docstates
+*.slnx
 *.userprefs
 *.DotSettings.user
 
@@ -22,8 +23,9 @@ bld/
 artifacts/
 
 # Visual Studio cache and database files
-.vs/
-.vs
+*.vs/
+*.vs
+APILibrary/.vs/
 bin/
 obj/
 *.VC.db
